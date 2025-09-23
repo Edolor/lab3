@@ -41,6 +41,7 @@ header {
     margin-right: 20px;
     margin-bottom: 16px;
     color: white;
+    padding: 16px; /* I just added this */
 }
 
 /* 
@@ -90,7 +91,8 @@ QUICK TASK 1:
     }
 }
 
-/*
-TASK 2:
-=> 
-*/
+@media (max-width: 400px) {
+    .project-item {
+        width: 180px;
+    }
+}
