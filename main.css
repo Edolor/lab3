@@ -28,3 +28,16 @@ header {
     display: table;
     clear: both;
 }
+
+.skill {
+    width: 360px;
+    background-color: aqua;
+}
+
+.project-item {
+    width: 360px;
+    background-color: orangered;
+    float: left;
+    margin-right: 20px;
+    color: white;
+}
