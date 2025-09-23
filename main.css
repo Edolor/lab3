@@ -1,12 +1,12 @@
 header {
     text-align: center;
-    background-color: red;
+    background-color: lightblue;
     color: white;
 }
 
 #customfooter {
     text-align: center;
-    background-color: blue;
+    background-color: lightblue;
     color: black;
 }
 
@@ -16,4 +16,15 @@ header {
 
 .second {
     color: orangered;
+}
+
+.element {
+    float: left;
+    margin-right: 20px;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
 }
